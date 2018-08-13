@@ -1,9 +1,18 @@
 # Welcome to the Headache Diary wiki!
 ## FAQ (Frequent Asked Questions):
+
+### How to run this code?
+Download or clone the code, preferably from the releases page (https://github.com/gidaltijunior/headache_diary/releases), extract the code somewhere in your computer, open a terminal/console, go to the place you extracted it and then type:<br>
+* if you are on a Linux computer:<br>
+`python3 main.py`
+* if you are on a Windows computer and Python 3 is the only available:<br>
+`python main.py`
+
 ### Does the application have any dependency to run?
 No, Headache Diary version 1.3 or less only uses standard Python libraries.
 
 ### Is there any requirement?
+It requires Python 3 to be installed.<br>
 It was tested on Ubuntu Gnome 16.04 (Linux) and Windows 10, with Python 3.5 and 3.6.<br>
 There is no specific hardware requirement, it is simply too light and simple to require anything better than a Raspberry Pi (I think).
 
