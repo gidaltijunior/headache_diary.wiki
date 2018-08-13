@@ -12,7 +12,7 @@ Download or clone the code, preferably from the releases page (https://github.co
 No, Headache Diary version 1.3 or less only uses standard Python libraries.
 
 ### Is there any requirement?
-It requires Python 3 to be installed.<br>
+It requires Python 3 installed on your computer.<br>
 It was tested on Ubuntu Gnome 16.04 (Linux) and Windows 10, with Python 3.5 and 3.6.<br>
 There is no specific hardware requirement, it is simply too light and simple to require anything better than a Raspberry Pi (I think).
 
