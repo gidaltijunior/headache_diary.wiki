@@ -5,7 +5,7 @@ No, Headache Diary version 1.3 or less only uses standard Python libraries.
 
 ### Is there any requirement?
 It was tested on Ubuntu Gnome 16.04 (Linux) and Windows 10, with Python 3.5 and 3.6.<br>
-There is no specific hardware requirement, it is simply to light and simple to require anything better than a Raspberry Pi (I think).
+There is no specific hardware requirement, it is simply too light and simple to require anything better than a Raspberry Pi (I think).
 
 ### Does this application cost anything?
 No. It is entirely free and it will be forever. You can also distribute it at will for free.<br>
