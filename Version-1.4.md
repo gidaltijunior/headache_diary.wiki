@@ -1,8 +1,6 @@
 # Headache Diary v1.4
 A simple way to daily register your headaches and migraines.
 
-Stay tuned! Improvements are on the way!
-
 The main view of the application:
 
 ![mainview](https://i.imgur.com/g1gPG9R.png)
