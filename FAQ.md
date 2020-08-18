@@ -9,11 +9,15 @@ Download or clone the code, preferably from the releases page (https://github.co
 `python main.py`
 
 ### Does the application have any dependency to run?
-No, Headache Diary version 1.3 or less only uses standard Python libraries.
+No, Headache Diary version 1.4 or less only uses standard Python libraries.<br>
+Although, some Python3 packages might not be available by default on some distributions.<br>
+In this case, you may need to install these packages via the system's package manager:<br>
+`sudo apt install python3-tk tix`<br>
+The example above is applicable for Ubuntu or any other Debian based Linux systems.<br>
 
 ### Is there any requirement?
 It requires Python 3 installed on your computer.<br>
-It was tested on Ubuntu Gnome 16.04 (Linux) and Windows 10, with Python 3.5 and 3.6.<br>
+It was tested on Ubuntu Gnome 16.04 (Linux), Elementary OS 5 (Hera) and Windows 10, with Python 3.5 and 3.6.<br>
 There is no specific hardware requirement, it is simply too light and simple to require anything better than a Raspberry Pi (I think).
 
 ### Does this application cost anything?
